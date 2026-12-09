@@ -1,20 +1,20 @@
 {
-  "name": "tangled_up_in_unicode",
-  "package": "tangled-up-in-unicode",
-  "version": "1.0.0",
-  "title": "مكتبة tangled_up_in_unicode — مكتبة tangled_up_in_unicode للغة APL للغة APL",
-  "description": "مكتبة tangled_up_in_unicode للغة APL. كلمات عربية للغة APL تلف حزمة tangled_up_in_unicode.",
-  "entry": "tangled_up_in_unicode_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tangled-up-in-unicode"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tangled_up_in_unicode"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tangled_up_in_unicode"
+ "name": "tangled_up_in_unicode",
+ "package": "tangled-up-in-unicode",
+ "version": "1.0.0",
+ "title": "مكتبة tangled_up_in_unicode للغة APL",
+ "description": "مكتبة tangled_up_in_unicode للغة APL. كلمات عربية للغة APL تلف حزمة tangled_up_in_unicode.",
+ "entry": "tangled_up_in_unicode_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tangled-up-in-unicode"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tangled_up_in_unicode"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tangled_up_in_unicode"
 }
