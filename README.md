@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة tangled_up_in_unicode للغة APL
 
 مكتبة tangled_up_in_unicode للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tangled_up_in_unicode`.
